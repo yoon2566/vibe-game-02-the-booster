@@ -2,7 +2,7 @@
 
 양발 부스터의 연료를 아끼며 하늘 섬을 올라가는 게임입니다. AI 코딩 도구로 만들고 고친 3D 등반 점프 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-02
+- 바로 하기: https://yoon2566.github.io/vibe-game-02-the-booster/
 - 조작: WASD 이동 / Space 점프 / Q·E 양발 추진
 - 살펴볼 점: 연료라는 자원으로 난이도 조절하기
 
